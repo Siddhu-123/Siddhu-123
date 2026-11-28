@@ -1,17 +1,81 @@
-<h1 align="center">Hi, I'm Sid 👋</h1>
-<p align="center"><b>B S Siddhartha</b> · Applied AI · Computer vision · Native macOS / iOS · Web</p>
+<div align="center">
 
-<p align="center">
+<h1>Hi, I'm Siddhartha 👋</h1>
+
+<p><b>B S Siddhartha</b> · I build applied AI, computer-vision and native macOS tools, end to end.</p>
+
+<p>
   <a href="https://siddhu-123.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-visit-0A66C2?style=for-the-badge" alt="Portfolio"></a>
   <a href="https://siddhu-123.github.io/project-inventory/"><img src="https://img.shields.io/badge/Project%20dossier-read-444?style=for-the-badge" alt="Project dossier"></a>
+  <img src="https://img.shields.io/badge/Open%20to-applied%20AI%20%2F%20ML%20roles-2ea44f?style=for-the-badge" alt="Open to applied AI / ML roles">
 </p>
 
-I build practical tools end to end: on-device AI for Apple Silicon, computer-vision experiments, native Mac utilities, and offline-first web apps. Each repo below has a README with an **At a glance** table and a **Progress** table, so you can see what it does and how finished it is at a glance.
+<sub>📍 Adelaide, Australia</sub>
 
-## 🧰 Stack
+</div>
+
+---
+
+### What I work on
+
+- 🧠 **On-device AI** for Apple Silicon: local vision-language agents with MLX, no cloud calls.
+- 👁️ **Computer vision** research: detection under motion blur, multimodal sensing, depth-based plant phenotyping.
+- 🍎 **Native macOS / iOS** apps in Swift and SwiftUI.
+- 🌐 **Offline-first web apps** in React and TypeScript that keep user data in the browser.
+- 🏗️ **Industry capstone** with SA Water: sensor placement for a city sewer network.
+
+Every repo has a README with a screenshot or architecture diagram, a feature list and a **Progress** table, so you can judge it in under a minute.
+
+## ⭐ Featured projects
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://github.com/Siddhu-123/sisic-music"><img src="https://github.com/Siddhu-123/sisic-music/raw/main/docs/screenshots/player.png" alt="Sisic Music vinyl player"></a>
+      <br/><b><a href="https://github.com/Siddhu-123/sisic-music">sisic-music</a></b>
+      <br/><sub>Music library that streams from your own Google Drive, with a vinyl-turntable player and a recommender.</sub>
+      <br/><sub><code>React</code> <code>Vite</code> <code>Drive API</code></sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/Siddhu-123/roots-family-archive"><img src="https://github.com/Siddhu-123/roots-family-archive/raw/main/docs/screenshots/tree.png" alt="Roots family tree view"></a>
+      <br/><b><a href="https://github.com/Siddhu-123/roots-family-archive">roots-family-archive</a></b>
+      <br/><sub>Private family tree and memory archive that runs entirely in the browser. No accounts, no server.</sub>
+      <br/><sub><code>TypeScript</code> <code>React</code> <code>IndexedDB</code></sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/Siddhu-123/pixelanimate"><img src="https://github.com/Siddhu-123/pixelanimate/raw/main/docs/screenshots/skin-painter.png" alt="PixelAnimate skin painter"></a>
+      <br/><b><a href="https://github.com/Siddhu-123/pixelanimate">pixelanimate</a></b>
+      <br/><sub>Browser studio for UV-mapped pixel-art animation, with Unity, Godot and GameMaker exporters.</sub>
+      <br/><sub><code>TypeScript</code> <code>React</code> <code>Canvas</code></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://github.com/Siddhu-123/walkerville-sensor-plan"><img src="https://github.com/Siddhu-123/walkerville-sensor-plan/raw/main/docs/screenshots/demo-start.jpg" alt="Walkerville sensor plan demo"></a>
+      <br/><b><a href="https://github.com/Siddhu-123/walkerville-sensor-plan">walkerville-sensor-plan</a></b>
+      <br/><sub>Capstone with SA Water: an interactive map demo of where to place sewer-level sensors.</sub>
+      <br/><sub><code>JavaScript</code> <code>MapLibre</code> <code>Optimisation</code></sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/Siddhu-123/ai-designed-3d-glasses-clipon"><img src="https://github.com/Siddhu-123/ai-designed-3d-glasses-clipon/raw/main/docs/img/render_3q.jpg" alt="3D glasses clip-on render"></a>
+      <br/><b><a href="https://github.com/Siddhu-123/ai-designed-3d-glasses-clipon">ai-designed-3d-glasses-clipon</a></b>
+      <br/><sub>A 3.3 g magnetic 3D-cinema clip-on, designed without CAD by directing AI agents in Blender.</sub>
+      <br/><sub><code>Blender</code> <code>Python</code> <code>3D printing</code></sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/Siddhu-123/recipe-app"><img src="https://github.com/Siddhu-123/recipe-app/raw/main/docs/screenshots/gallery.png" alt="Recipe poster gallery"></a>
+      <br/><b><a href="https://github.com/Siddhu-123/recipe-app">recipe-app</a></b>
+      <br/><sub>Family Telugu recipes, transcribed from spoken recordings and turned into illustrated posters.</sub>
+      <br/><sub><code>JavaScript</code> <code>Static site</code></sub>
+    </td>
+  </tr>
+</table>
+
+## 🧰 Tech I use
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white)
+![MLX](https://img.shields.io/badge/Apple%20MLX-000000?logo=apple&logoColor=white)
 ![Swift](https://img.shields.io/badge/Swift-F05138?logo=swift&logoColor=white)
 ![SwiftUI](https://img.shields.io/badge/SwiftUI-0D96F6?logo=swift&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
@@ -21,55 +85,53 @@ I build practical tools end to end: on-device AI for Apple Silicon, computer-vis
 ![Blender](https://img.shields.io/badge/Blender-E87D0D?logo=blender&logoColor=white)
 ![LaTeX](https://img.shields.io/badge/LaTeX-008080?logo=latex&logoColor=white)
 
-## ⭐ Featured
-
-| Project | What it is | Stack |
-|---|---|---|
-| [**sisic-music**](https://github.com/Siddhu-123/sisic-music) | Personal music library that streams from your own Google Drive, with a vinyl-turntable player | React, Vite, Drive API |
-| [**notch**](https://github.com/Siddhu-123/notch) | Native macOS notch utility: music, calendar, shelf and controls | Swift, SwiftUI |
-| [**clicky-mac**](https://github.com/Siddhu-123/clicky-mac) | Local AI cursor companion and agent for Apple Silicon | Python, MLX, Qwen-VL |
-| [**roots-family-archive**](https://github.com/Siddhu-123/roots-family-archive) | Offline-first family tree and memory archive that runs in the browser | TypeScript, React |
-| [**pixelanimate**](https://github.com/Siddhu-123/pixelanimate) | Browser studio for UV-mapped pixel-art animation with game-engine exporters | TypeScript, React |
-| [**ai-designed-3d-glasses-clipon**](https://github.com/Siddhu-123/ai-designed-3d-glasses-clipon) | 3.3 g magnetic 3D-cinema clip-on, designed by directing AI agents in Blender | Blender, Python, LaTeX |
-
-## 📊 Project status
+## 📊 All projects and their status
 
 **Legend:** ✅ Complete · 🚧 Active · 🧪 Prototype · ⏸️ Paused
 
-### Apps and tools
+<details open>
+<summary><b>Apps and tools</b></summary>
 
-| Repo | Summary | Status |
-|---|---|---|
-| [sisic-music](https://github.com/Siddhu-123/sisic-music) | Drive-backed music player and recommender | 🚧 Active |
-| [notch](https://github.com/Siddhu-123/notch) | macOS notch utility | 🧪 Prototype |
-| [clicky-mac](https://github.com/Siddhu-123/clicky-mac) | On-device AI cursor companion | 🧪 Prototype |
-| [detpass](https://github.com/Siddhu-123/detpass) | Storage-free deterministic passwords: Chrome extension + iPhone app | 🚧 Active |
-| [agent-hub-app](https://github.com/Siddhu-123/agent-hub-app) | macOS menu-bar console for orchestrating AI coding assistants | ⏸️ Paused |
-| [roots-family-archive](https://github.com/Siddhu-123/roots-family-archive) | Private offline family tree | ✅ Complete |
-| [pixelanimate](https://github.com/Siddhu-123/pixelanimate) | Pixel-art UV animation studio | ✅ Complete |
-| [whatsapp-clone](https://github.com/Siddhu-123/whatsapp-clone) | Viewer for exported chat ZIPs, fully client-side | ✅ Complete |
-| [recipe-app](https://github.com/Siddhu-123/recipe-app) | Family Telugu recipes as illustrated posters | 🚧 Active |
-| [portfolio](https://github.com/Siddhu-123/portfolio) | My portfolio site | 🚧 Active |
-| [project-inventory](https://github.com/Siddhu-123/project-inventory) | Engineering dossier and skills inventory (HTML + PDF + LaTeX) | ✅ Complete |
+| Repo | Summary | Stack | Status |
+|---|---|---|---|
+| [sisic-music](https://github.com/Siddhu-123/sisic-music) | Drive-backed music player and recommender | React, Vite | 🚧 Active |
+| [notch](https://github.com/Siddhu-123/notch) | macOS notch utility: music, calendar, shelf, controls | Swift, SwiftUI | 🧪 Prototype |
+| [clicky-mac](https://github.com/Siddhu-123/clicky-mac) | On-device AI cursor companion for Apple Silicon | Python, MLX | 🧪 Prototype |
+| [detpass](https://github.com/Siddhu-123/detpass) | Storage-free deterministic passwords: Chrome extension + iPhone app | JavaScript, Swift | 🚧 Active |
+| [agent-hub-app](https://github.com/Siddhu-123/agent-hub-app) | macOS menu-bar console for orchestrating AI coding assistants | Swift | ⏸️ Paused |
+| [roots-family-archive](https://github.com/Siddhu-123/roots-family-archive) | Private offline family tree | TypeScript, React | ✅ Complete |
+| [pixelanimate](https://github.com/Siddhu-123/pixelanimate) | Pixel-art UV animation studio | TypeScript, React | ✅ Complete |
+| [whatsapp-clone](https://github.com/Siddhu-123/whatsapp-clone) | Viewer for exported chat ZIPs, fully client-side | TypeScript, React | ✅ Complete |
+| [recipe-app](https://github.com/Siddhu-123/recipe-app) | Family Telugu recipes as illustrated posters | JavaScript | 🚧 Active |
+| [portfolio](https://github.com/Siddhu-123/portfolio) | My portfolio site | React, Tailwind | 🚧 Active |
+| [project-inventory](https://github.com/Siddhu-123/project-inventory) | Engineering dossier and skills inventory | HTML, LaTeX | ✅ Complete |
 
-### Research, capstone and coursework
+</details>
 
-| Repo | Summary | Status |
-|---|---|---|
-| [walkerville-sensor-plan](https://github.com/Siddhu-123/walkerville-sensor-plan) | Capstone demo: sewer sensor-placement plan (SA Water) | ✅ Complete |
-| [waste_water_network_sensor-papers](https://github.com/Siddhu-123/waste_water_network_sensor-papers) | Team library of wastewater-sensor papers and reviews | 🚧 Active |
-| [ai-designed-3d-glasses-clipon](https://github.com/Siddhu-123/ai-designed-3d-glasses-clipon) | AI-directed CAD-free hardware design | 🧪 Prototype |
-| [computer_vision_assignment_1](https://github.com/Siddhu-123/computer_vision_assignment_1) | Motion blur vs YOLOv8n: restoration and fine-tuning study | ✅ Complete |
-| [Aiml-summer-competition](https://github.com/Siddhu-123/Aiml-summer-competition) | Plant dry-weight estimation from RGB + depth: data tools | 🧪 Prototype |
+<details open>
+<summary><b>Research, capstone and coursework</b></summary>
 
-### Early work
+| Repo | Summary | Stack | Status |
+|---|---|---|---|
+| [walkerville-sensor-plan](https://github.com/Siddhu-123/walkerville-sensor-plan) | Capstone demo: sewer sensor-placement plan (SA Water) | JavaScript, MapLibre | ✅ Complete |
+| [waste_water_network_sensor-papers](https://github.com/Siddhu-123/waste_water_network_sensor-papers) | Team library of wastewater-sensor papers and reviews | JavaScript | 🚧 Active |
+| [ai-designed-3d-glasses-clipon](https://github.com/Siddhu-123/ai-designed-3d-glasses-clipon) | AI-directed, CAD-free hardware design | Blender, Python | 🧪 Prototype |
+| [computer_vision_assignment_1](https://github.com/Siddhu-123/computer_vision_assignment_1) | Motion blur vs YOLOv8n: restoration and fine-tuning study | PyTorch, YOLOv8 | ✅ Complete |
+| [Aiml-summer-competition](https://github.com/Siddhu-123/Aiml-summer-competition) | Plant dry-weight estimation from RGB + depth: data tools | Python, Three.js | 🧪 Prototype |
 
-| Repo | Summary | Status |
-|---|---|---|
-| [pixo](https://github.com/Siddhu-123/pixo) | NFT marketplace: React + Express + MongoDB | 🧪 Prototype |
-| [finalwebsitepixopolis](https://github.com/Siddhu-123/finalwebsitepixopolis) | Front-end of the Pixopolis marketplace (college project) | 🧪 Prototype |
-| [digitalclock](https://github.com/Siddhu-123/digitalclock) | Clock drawn with 108 rotating CSS dials | ✅ Complete |
-| [lifeofgame](https://github.com/Siddhu-123/lifeofgame) | Conway's Game of Life in p5.js | ✅ Complete |
-| [mouse-following-pointer](https://github.com/Siddhu-123/mouse-following-pointer) | Trailing two-dot custom cursor | ✅ Complete |
+</details>
+
+<details>
+<summary><b>Early work</b></summary>
+
+| Repo | Summary | Stack | Status |
+|---|---|---|---|
+| [pixo](https://github.com/Siddhu-123/pixo) | NFT marketplace: React + Express + MongoDB | JavaScript | 🧪 Prototype |
+| [finalwebsitepixopolis](https://github.com/Siddhu-123/finalwebsitepixopolis) | Front-end of the Pixopolis marketplace (college project) | React | 🧪 Prototype |
+| [digitalclock](https://github.com/Siddhu-123/digitalclock) | Clock drawn with 108 rotating CSS dials | JavaScript, CSS | ✅ Complete |
+| [lifeofgame](https://github.com/Siddhu-123/lifeofgame) | Conway's Game of Life in p5.js | JavaScript | ✅ Complete |
+| [mouse-following-pointer](https://github.com/Siddhu-123/mouse-following-pointer) | Trailing two-dot custom cursor | JavaScript, CSS | ✅ Complete |
+
+</details>
 
 <p align="center"><sub>Status reflects each repo's own Progress table.</sub></p>
