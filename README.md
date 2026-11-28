@@ -51,7 +51,7 @@ Every repo has a README with a screenshot or architecture diagram, a feature lis
   </tr>
   <tr>
     <td width="33%" valign="top">
-      <a href="https://github.com/Siddhu-123/walkerville-sensor-plan"><img src="https://github.com/Siddhu-123/walkerville-sensor-plan/raw/main/docs/screenshots/demo-start.jpg" alt="Walkerville sensor plan demo"></a>
+      <a href="https://github.com/Siddhu-123/walkerville-sensor-plan"><img src="https://github.com/Siddhu-123/walkerville-sensor-plan/raw/main/demo/readme/demo-start.jpg" alt="Walkerville sensor plan demo"></a>
       <br/><b><a href="https://github.com/Siddhu-123/walkerville-sensor-plan">walkerville-sensor-plan</a></b>
       <br/><sub>Capstone with SA Water: an interactive map demo of where to place sewer-level sensors.</sub>
       <br/><sub><code>JavaScript</code> <code>MapLibre</code> <code>Optimisation</code></sub>
