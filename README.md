@@ -6,7 +6,6 @@
 
 <p>
   <a href="https://siddhu-123.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-visit-0A66C2?style=for-the-badge" alt="Portfolio"></a>
-  <a href="https://siddhu-123.github.io/project-inventory/"><img src="https://img.shields.io/badge/Project%20dossier-read-444?style=for-the-badge" alt="Project dossier"></a>
   <img src="https://img.shields.io/badge/Open%20to-applied%20AI%20%2F%20ML%20roles-2ea44f?style=for-the-badge" alt="Open to applied AI / ML roles">
 </p>
 
@@ -22,7 +21,7 @@
 - 👁️ **Computer vision** research: detection under motion blur, multimodal sensing, depth-based plant phenotyping.
 - 🍎 **Native macOS / iOS** apps in Swift and SwiftUI.
 - 🌐 **Offline-first web apps** in React and TypeScript that keep user data in the browser.
-- 🏗️ **Industry capstone** with SA Water: sensor placement for a city sewer network.
+- 🏗️ **Industry capstone** for SA Water, in a team of five: where to place sewer sensors in one Adelaide suburb.
 
 Every repo has a README with a screenshot or architecture diagram, a feature list and a **Progress** table, so you can judge it in under a minute.
 
@@ -33,8 +32,8 @@ Every repo has a README with a screenshot or architecture diagram, a feature lis
     <td width="33%" valign="top">
       <a href="https://github.com/Siddhu-123/sisic-music"><img src="https://github.com/Siddhu-123/sisic-music/raw/main/docs/screenshots/player.png" alt="Sisic Music vinyl player"></a>
       <br/><b><a href="https://github.com/Siddhu-123/sisic-music">sisic-music</a></b>
-      <br/><sub>Music library that streams from your own Google Drive, with a vinyl-turntable player and a recommender.</sub>
-      <br/><sub><code>React</code> <code>Vite</code> <code>Drive API</code></sub>
+      <br/><sub>Music streaming from Google Drive, with a record you can turn by hand and a recommender that learns from plays and skips.</sub>
+      <br/><sub><code>React</code> <code>Cloudflare</code> <code>Drive API</code></sub>
     </td>
     <td width="33%" valign="top">
       <a href="https://github.com/Siddhu-123/roots-family-archive"><img src="https://github.com/Siddhu-123/roots-family-archive/raw/main/docs/screenshots/tree.png" alt="Roots family tree view"></a>
@@ -92,45 +91,46 @@ Every repo has a README with a screenshot or architecture diagram, a feature lis
 <details open>
 <summary><b>Apps and tools</b></summary>
 
-| Repo | Summary | Stack | Status |
-|---|---|---|---|
-| [sisic-music](https://github.com/Siddhu-123/sisic-music) | Drive-backed music player and recommender | React, Vite | 🚧 Active |
-| [notch](https://github.com/Siddhu-123/notch) | macOS notch utility: music, calendar, shelf, controls | Swift, SwiftUI | 🧪 Prototype |
-| [clicky-mac](https://github.com/Siddhu-123/clicky-mac) | On-device AI cursor companion for Apple Silicon | Python, MLX | 🧪 Prototype |
-| [detpass](https://github.com/Siddhu-123/detpass) | Storage-free deterministic passwords: Chrome extension + iPhone app | JavaScript, Swift | 🚧 Active |
-| [agent-hub-app](https://github.com/Siddhu-123/agent-hub-app) | macOS menu-bar console for orchestrating AI coding assistants | Swift | ⏸️ Paused |
-| [roots-family-archive](https://github.com/Siddhu-123/roots-family-archive) | Private offline family tree | TypeScript, React | ✅ Complete |
-| [pixelanimate](https://github.com/Siddhu-123/pixelanimate) | Pixel-art UV animation studio | TypeScript, React | ✅ Complete |
-| [whatsapp-clone](https://github.com/Siddhu-123/whatsapp-clone) | Viewer for exported chat ZIPs, fully client-side | TypeScript, React | ✅ Complete |
-| [recipe-app](https://github.com/Siddhu-123/recipe-app) | Family Telugu recipes as illustrated posters | JavaScript | 🚧 Active |
-| [portfolio](https://github.com/Siddhu-123/portfolio) | My portfolio site | React, Tailwind | 🚧 Active |
-| [project-inventory](https://github.com/Siddhu-123/project-inventory) | Engineering dossier and skills inventory | HTML, LaTeX | ✅ Complete |
+| Repo | Summary | Stack | Live | Status |
+|---|---|---|---|---|
+| [sisic-music](https://github.com/Siddhu-123/sisic-music) | Music streaming app with a record player and recommender | React, Cloudflare | [Sign-in only](https://sisic-music.pages.dev) | 🚧 Active |
+| Divvzen (source private) | Bill splitting, item by item, from a photo of the receipt | React, TypeScript, Cloudflare | [Open](https://divvzen.sidcode3535.workers.dev) | 🚧 Active |
+| [notch](https://github.com/Siddhu-123/notch) | macOS notch utility: music, calendar, shelf, controls | Swift, SwiftUI | – | 🧪 Prototype |
+| [clicky-mac](https://github.com/Siddhu-123/clicky-mac) | On-device AI cursor companion for Apple Silicon | Python, MLX | – | 🧪 Prototype |
+| [detpass](https://github.com/Siddhu-123/detpass) | Storage-free deterministic passwords: Chrome extension + iPhone app | JavaScript, Swift | [Chrome Store](https://chromewebstore.google.com/detail/secret-password-generator/mfgnlfigpdcgfmndaljciagcgjiicnal) | 🚧 Active |
+| [agent-hub-app](https://github.com/Siddhu-123/agent-hub-app) | macOS menu-bar console for orchestrating AI coding assistants | Swift | – | ⏸️ Paused |
+| [roots-family-archive](https://github.com/Siddhu-123/roots-family-archive) | Private offline family tree | TypeScript, React | [Open](https://siddhu-123.github.io/roots-family-archive/) | ✅ Complete |
+| [pixelanimate](https://github.com/Siddhu-123/pixelanimate) | Pixel-art UV animation studio | TypeScript, React | [Open](https://siddhu-123.github.io/pixelanimate/) | ✅ Complete |
+| [whatsapp-clone](https://github.com/Siddhu-123/whatsapp-clone) | Viewer for exported chat ZIPs, fully client-side | TypeScript, React | [Open](https://siddhu-123.github.io/whatsapp-clone/) | ✅ Complete |
+| [recipe-app](https://github.com/Siddhu-123/recipe-app) | Family Telugu recipes as illustrated posters | JavaScript | [Open](https://siddhu-123.github.io/recipe-app/) | 🚧 Active |
+| [portfolio](https://github.com/Siddhu-123/portfolio) | My portfolio site | React, Tailwind | [Open](https://siddhu-123.github.io/portfolio/) | 🚧 Active |
+| [project-inventory](https://github.com/Siddhu-123/project-inventory) | Engineering dossier and skills inventory | HTML, LaTeX | [Open](https://siddhu-123.github.io/project-inventory/) | ✅ Complete |
 
 </details>
 
 <details open>
 <summary><b>Research, capstone and coursework</b></summary>
 
-| Repo | Summary | Stack | Status |
-|---|---|---|---|
-| [walkerville-sensor-plan](https://github.com/Siddhu-123/walkerville-sensor-plan) | Capstone demo: sewer sensor-placement plan (SA Water) | JavaScript, MapLibre | ✅ Complete |
-| [waste_water_network_sensor-papers](https://github.com/Siddhu-123/waste_water_network_sensor-papers) | Team library of wastewater-sensor papers and reviews | JavaScript | 🚧 Active |
-| [ai-designed-3d-glasses-clipon](https://github.com/Siddhu-123/ai-designed-3d-glasses-clipon) | AI-directed, CAD-free hardware design | Blender, Python | 🧪 Prototype |
-| [computer_vision_assignment_1](https://github.com/Siddhu-123/computer_vision_assignment_1) | Motion blur vs YOLOv8n: restoration and fine-tuning study | PyTorch, YOLOv8 | ✅ Complete |
-| [Aiml-summer-competition](https://github.com/Siddhu-123/Aiml-summer-competition) | Plant dry-weight estimation from RGB + depth: data tools | Python, Three.js | 🧪 Prototype |
+| Repo | Summary | Stack | Live | Status |
+|---|---|---|---|---|
+| [walkerville-sensor-plan](https://github.com/Siddhu-123/walkerville-sensor-plan) | Capstone demo: sewer sensor-placement plan (SA Water) | JavaScript, MapLibre | [Open](https://siddhu-123.github.io/walkerville-sensor-plan/demo.html) | ✅ Complete |
+| [waste_water_network_sensor-papers](https://github.com/Siddhu-123/waste_water_network_sensor-papers) | Team library of wastewater-sensor papers and reviews | JavaScript | [Open](https://siddhu-123.github.io/waste_water_network_sensor-papers/) | 🚧 Active |
+| [ai-designed-3d-glasses-clipon](https://github.com/Siddhu-123/ai-designed-3d-glasses-clipon) | AI-directed, CAD-free hardware design | Blender, Python | – | 🧪 Prototype |
+| [computer_vision_assignment_1](https://github.com/Siddhu-123/computer_vision_assignment_1) | Motion blur vs YOLOv8n: restoration and fine-tuning study | PyTorch, YOLOv8 | – | ✅ Complete |
+| [Aiml-summer-competition](https://github.com/Siddhu-123/Aiml-summer-competition) | Plant dry-weight estimation from RGB + depth: data tools | Python, Three.js | – | 🧪 Prototype |
 
 </details>
 
 <details>
 <summary><b>Early work</b></summary>
 
-| Repo | Summary | Stack | Status |
-|---|---|---|---|
-| [pixo](https://github.com/Siddhu-123/pixo) | NFT marketplace: React + Express + MongoDB | JavaScript | 🧪 Prototype |
-| [finalwebsitepixopolis](https://github.com/Siddhu-123/finalwebsitepixopolis) | Front-end of the Pixopolis marketplace (college project) | React | 🧪 Prototype |
-| [digitalclock](https://github.com/Siddhu-123/digitalclock) | Clock drawn with 108 rotating CSS dials | JavaScript, CSS | ✅ Complete |
-| [lifeofgame](https://github.com/Siddhu-123/lifeofgame) | Conway's Game of Life in p5.js | JavaScript | ✅ Complete |
-| [mouse-following-pointer](https://github.com/Siddhu-123/mouse-following-pointer) | Trailing two-dot custom cursor | JavaScript, CSS | ✅ Complete |
+| Repo | Summary | Stack | Live | Status |
+|---|---|---|---|---|
+| [pixo](https://github.com/Siddhu-123/pixo) | NFT marketplace: React + Express + MongoDB | JavaScript | – | 🧪 Prototype |
+| [finalwebsitepixopolis](https://github.com/Siddhu-123/finalwebsitepixopolis) | Front-end of the Pixopolis marketplace (college project) | React | – | 🧪 Prototype |
+| [digitalclock](https://github.com/Siddhu-123/digitalclock) | Clock drawn with 108 rotating CSS dials | JavaScript, CSS | [Open](https://siddhu-123.github.io/digitalclock/digi.html) | ✅ Complete |
+| [lifeofgame](https://github.com/Siddhu-123/lifeofgame) | Conway's Game of Life in p5.js | JavaScript | [Open](https://siddhu-123.github.io/lifeofgame/gameoflife.html) | ✅ Complete |
+| [mouse-following-pointer](https://github.com/Siddhu-123/mouse-following-pointer) | Trailing two-dot custom cursor | JavaScript, CSS | [Open](https://siddhu-123.github.io/mouse-following-pointer/cursor.html) | ✅ Complete |
 
 </details>
 
